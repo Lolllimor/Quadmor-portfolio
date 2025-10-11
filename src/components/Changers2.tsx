@@ -49,9 +49,11 @@ export const Changers2 = () => {
               target="_blank"
               rel="noopener noreferrer"
               href="https://www.behance.net/gallery/235856111/Changers-UX-Case-Study"
-              className="bg-[#1CA5AF] rounded-[2.5rem] flex  w-full items-center justify-center py-2.5 mt-[38px]"
+              className="border border-[#1CA5AF] rounded-[2.5rem]  mt-[38px]"
             >
-              Click to View Full Case Study
+              <div className="bg-[#1CA5AF] text-white w-full rounded-[2.5rem] py-2.5 flex items-center justify-center border-2 border-white">
+                Click to View Full Case Study
+              </div>
             </a>
           </div>
         </div>

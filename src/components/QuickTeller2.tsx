@@ -53,7 +53,7 @@ export const QuickTeller2 = () => {
               className="border border-darkBlue rounded-[2.5rem]"
             >
               <div className="bg-darkBlue text-white w-full py-2.5 rounded-[2.5rem] flex items-center justify-center border-[12px] border-white">
-                Full Case Study - 90% Done
+                Click to View Full Case Study
               </div>
             </a>
           </div>
